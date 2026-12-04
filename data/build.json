@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-03T19:13:12-05:00",
+ "built_at": "2026-12-04T08:09:52-05:00",
  "counts": {
-  "real": 563,
+  "real": 383,
   "sample": 38,
   "retailers": 10,
   "stores": 23,
-  "flyers": 47
+  "flyers": 48
  },
- "source_commit": "d3d4900"
+ "source_commit": "18507c6"
 }
