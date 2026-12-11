@@ -1,2 +1,2 @@
 /* 由 scripts/export_site.py 生成：静态模式 */
-window.MGD_STATIC = {"data": "data/site.json", "build": "2026-12-10T20:12:17-05:00", "issues": "https://github.com/mrgreedcp-spec/mississauga-deals/issues/new"};
+window.MGD_STATIC = {"data": "data/site.json", "build": "2026-12-11T08:09:52-05:00", "issues": "https://github.com/mrgreedcp-spec/mississauga-deals/issues/new"};
