@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-23T08:15:12-05:00",
+ "built_at": "2026-12-24T08:07:52-05:00",
  "counts": {
-  "real": 321,
+  "real": 178,
   "sample": 38,
   "retailers": 10,
   "stores": 23,
   "flyers": 59
  },
- "source_commit": "a8fce3c"
+ "source_commit": "c5ebd44"
 }
