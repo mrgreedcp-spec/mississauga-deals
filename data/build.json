@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T08:15:09-05:00",
+ "built_at": "2026-12-31T10:05:25-05:00",
  "counts": {
   "real": 214,
   "sample": 38,
@@ -7,5 +7,5 @@
   "stores": 23,
   "flyers": 62
  },
- "source_commit": "a188c6b"
+ "source_commit": "2dcc1e3"
 }
